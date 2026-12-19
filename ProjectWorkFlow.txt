@@ -1,0 +1,17 @@
+Python Flask DevOps Project
+
+Step 1: Developer writes Python application.
+
+Step 2: Developer pushes source code to GitHub.
+
+Step 3: Jenkins checks out the repository.
+
+Step 4: Jenkins builds the Docker image.
+
+Step 5: Docker image is pushed to Docker Hub.
+
+Step 6: Kubernetes pulls the Docker image.
+
+Step 7: Kubernetes runs the Python application.
+
+Step 8: Users access the application.
